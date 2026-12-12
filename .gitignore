@@ -1,0 +1,50 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# API keys and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+secrets.toml
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Private research data
+*.xlsx
+*.xls
+*.csv
+data/
+exports/
+uploads/
+
+# Cache and temporary files
+.cache/
+.pytest_cache/
+*.log
+*.tmp
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Development backups
+app_backup*.py
+app_working_backup*.py
+app_stage*.py
+app_original.py
+assets/styles_backup*.css
